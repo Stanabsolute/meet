@@ -1,31 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
-  
+  <link rel="stylesheet" href="./assets/style.css">
   <title>Frontend Mentor | Meet landing page</title>
 </head>
-<body>
-  Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.
 
-  Download v1.3
-  What is it?
+<body class="red-hat-display-regular">
+  <header>
+    <img class="logo" src="./assets/logo.svg" alt="">
+    <div class="hero-info container">
+      <h1 class="red-hat-display-black">Group Chat for everyone</h1>
 
-  01
-  Built for modern use
+      <p class="red-hat-display-medium">Meet makes it easy to connect with others face-to-face virtually and collaborate
+        across any device.</p>
 
-  Smarter meetings, all in one place
+      <div class="flex-container">
+        <button class="red-hat-display-black btn btn-download">Download <span>v1.3</span></button>
+        <button class="red-hat-display-black btn btn-what">What is it?</button>
+      </div>
+    </div>
 
-  Send messages, share files, show your screen, and record your meetings — all in one 
-  workspace. Control who can join with invite-only team access, data encryption, and data export.
+  </header>
+  <main>
+    <section class="gallery container">
+      <div class="red-hat-display-black list ">01</div>
+      <div class="gallery-content">
+        <img src="./assets/desktop/image-woman-in-videocall.jpg" alt=""><img src="./assets/desktop/image-women-videochatting.jpg" alt=""><img src="./assets/desktop/image-men-in-meeting.jpg" alt=""><img src="./assets/desktop/image-man-texting.jpg" alt="">
+      </div>
+    </section>
+    <section class="built container">
+      <h2 class="red red-hat-display-black"> Built for modern use</h2>
 
-  02
-  Experience more together
-  Stay connected with reliable HD meetings and unlimited one-on-one and group video sessions.
+      <h3 class="red-hat-display-black"> Smarter meetings, all in one place</h3>
 
-  Download v1.3
+      <p class="red-hat-display-medium">
+        Send messages, share files, show your screen, and record your meetings — all in one
+        workspace. Control who can join with invite-only team access, data encryption, and data export.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <div class="red-hat-display-black list">02</div>
+    <div class="container">
+      <h2 class="red-hat-display-black">Experience more together</h2>
+      <p class="red-hat-display-medium"> Stay connected with reliable HD meetings and unlimited one-on-one and group
+        video
+        sessions.</p>
+        
+        <button class="red-hat-display-black btn btn-download btn-bottom">Download <span>v1.3</span></button>
+      </div>
+  </footer>
+
+
 </body>
+
 </html>

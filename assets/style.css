@@ -1,0 +1,278 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    font-family: inherit;
+}
+
+.red-hat-display-regular {
+    font-family: "Red Hat Display", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.red-hat-display-medium {
+    font-weight: 500;
+}
+
+.red-hat-display-bold {
+    font-weight: 700;
+}
+
+.red-hat-display-black {
+    font-weight: 900;
+
+}
+
+.container {
+    max-width: 1110px;
+    /* background-color: #f50b0b; */
+    margin-right: auto;
+    margin-left: auto;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+header {
+    padding-top: 80px;
+    margin-bottom: 110px;
+    text-align: center;
+    /* padding-bottom: 110px; */
+}
+
+.logo {
+    margin-bottom: 60px;
+
+}
+
+h1 {
+    font-size: 64px;
+    line-height: 64px;
+    text-align: center;
+    color: #28283D;
+    margin-bottom: 34px;
+}
+
+.hero-info {
+    box-sizing: content-box;
+    width: 100%;
+    max-width: 540px;
+    text-align: center;
+    /* margin: auto; */
+    position: relative;
+    padding-top: 47px;
+    padding-right: 88px;
+    padding-left: 88px;
+}
+
+.hero-info::before {
+    /* content: "1"; */
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 394px;
+    height: 358px;
+    transform: translateX(-100%);
+    background-image: url(./desktop/image-hero-left.png);
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+.hero-info::after {
+    /* content: "2"; */
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 394px;
+    height: 358px;
+    transform: translateX(100%);
+    background-image: url(./desktop/image-hero-right.png);
+    background-position: left bottom;
+    background-repeat: no-repeat;
+}
+
+p.red-hat-display-medium {
+    font-size: 18px;
+    text-align: center;
+    color: #87879D;
+    margin-bottom: 32px;
+}
+
+.flex-container {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+
+.btn {
+    border-radius: 29px;
+    height: 58px;
+    color: #FAFAFA;
+
+}
+
+.btn:hover {
+    opacity: 0.75;
+}
+
+.btn-download {
+    background-color: #4D96A9;
+    width: 193px;
+}
+
+.btn-download span {
+    color: #8FE3F9;
+}
+
+.btn-what {
+    background-color: #855FB1;
+    width: 140px;
+}
+
+.list {
+    background: #FAFAFA;
+    border: 1px solid rgba(135, 135, 157, 0.25);
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    line-height: 26px;
+    color: #87879D;
+    margin-right: auto;
+    margin-left: auto;
+    position: relative;
+    margin-bottom: 64px;
+}
+
+.list::before {
+    /* content: "1"; */
+    content: "";
+    position: absolute;
+    /* top: -84px;
+    left: 28px; */
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    width: 1px;
+    height: 84px;
+    background-color: #87879D;
+    opacity: 0.25;
+}
+
+.gallery {
+    padding-top: 84px;
+}
+
+.gallery-content {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 80px;
+}
+
+.gallery-content img {
+    width: 255px;
+    height: 242px;
+}
+
+image {
+    color: #28283D;
+}
+
+.built {
+    text-align: center;
+    /* justify-content: center; */
+    max-width: 540px;
+    /* height: 240px; */
+    /* margin-right: auto;
+    margin: auto; */
+    margin-bottom: 184px;
+}
+
+.build h2 {
+    color: #4D96A9;
+    margin-bottom: 16px;
+    height: 26px;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+h3 {
+    margin-bottom: 32px;
+    font-size: 40px;
+    line-height: 44px;
+    color: #28283D;
+    justify-content: center;
+
+}
+
+footer {
+    background-color: #4D96A9;
+    position: relative;
+    padding-top: 116px;
+    padding-bottom: 104px;
+    background-image: url(./desktop/img-footer.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer h2 {
+    max-width: 350px;
+    font-size: 40px;
+    line-height: 44px;
+    color: #FAFAFA;
+}
+
+footer p.red-hat-display-medium {
+    max-width: 350px;
+    font-size: 18px;
+    line-height: 26px;
+    color: #FAFAFA;
+    text-align: left;
+}
+
+footer .list {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.btn-bottom {
+    background-color: #855FB1;
+}
+
+.btn-bottom span {
+    color: #D9B8FF;
+}
